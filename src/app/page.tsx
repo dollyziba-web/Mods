@@ -180,10 +180,10 @@ export default function HomePage() {
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
-                  href="/projects"
+                  href="/services"
                   className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-sm bg-[#36D17C] text-[#080B0A] font-mono text-xs font-semibold uppercase tracking-wider hover:bg-[#B5F5CD] active:bg-[#1C8E56] transition-colors duration-200"
                 >
-                  EXPLORE OUR WORK
+                  EXPLORE SERVICES
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
