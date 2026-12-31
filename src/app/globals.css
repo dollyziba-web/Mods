@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-primary: #080b0a;
+  --color-bg-secondary: #101613;
+  --color-bg-elevated: #151d19;
+  --color-emerald-primary: #36d17c;
+  --color-emerald-secondary: #1c8e56;
+  --color-text-primary: #f1f5f2;
+  --color-text-muted: #929d96;
+  --color-border-subtle: #25332b;
+  --color-highlight-subtle: #b5f5cd;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #080b0a;
+    color: #f1f5f2;
+  }
+
+  body {
+    background-color: #080b0a;
+    color: #f1f5f2;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: rgba(54, 209, 124, 0.25);
+    color: #b5f5cd;
+  }
+}
+
+/* Custom subtle grid background for technical sections */
+.bg-tech-grid {
+  background-image: linear-gradient(to right, rgba(37, 51, 43, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 51, 43, 0.22) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
